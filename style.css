@@ -15,8 +15,8 @@ body {
 .logo {
     margin-left: 105px;
     margin-right: 105px;
-    margin-bottom: 32px;
-    margin-top: 20px;
+    margin-bottom: 12px;
+    margin-top: 12px;
     height: 100px;
     width: 100px;
 }
@@ -85,10 +85,15 @@ button {
     outline: none;
     background-color: #00e8fc;
     color: #fff;
-    font-size: 16px;
+    font-family: Georgia;
+    font-size: 32px;
     font-weight: bold;
     border-radius: 24px;
 }
+
 a {
     text-decoration: none;
+}
+.have-fun {
+    color: #fff;
 }
